@@ -1,5 +1,5 @@
 <div>
-  <img style="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&section=header&reversal=true&text=Seja%20bem%20vindo(a)%20ao%20meu%20perfil!&fontSize=50&fontColor=FFFFFF&fontAlign=50&fontAlignY=50&rotate=0&stroke=-&strokeWidth=0&descSize=20&descAlign=50&descAlignY=50&textBg=false&color=gradient"  />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&section=header&reversal=true&text=Seja%20bem%20vindo(a)%20ao%20meu%20perfil!&fontSize=50&fontColor=FFFFFF&fontAlign=50&fontAlignY=50&rotate=0&stroke=-&strokeWidth=0&descSize=20&descAlign=50&descAlignY=50&textBg=false&color=gradient"  />
 </div>
 
 ###
@@ -33,25 +33,33 @@
 ###
 
 <div align="center">
-  <a href="https://SEU-LINK.vercel.app">Portfólio</a> ·
-  <a href="mailto:guilhermeoligonzales@gmail.com">E-mail</a>
+  <a href="https://guilhermeog-dev-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Ver_Portf%C3%B3lio-2563EB?style=for-the-badge&logo=vercel&logoColor=white" height="40" alt="Ver portfólio" /></a>
+  <a href="mailto:guilhermeoligonzales@gmail.com"><img src="https://img.shields.io/badge/Enviar_e--mail-D14836?style=for-the-badge&logo=gmail&logoColor=white" height="40" alt="Enviar e-mail" /></a>
+  <a href="https://github.com/TCC-Tournament/tcc-tournament"><img src="https://img.shields.io/badge/Projeto_GameOn-7C3AED?style=for-the-badge&logo=github&logoColor=white" height="40" alt="Projeto GameOn" /></a>
 </div>
 
-## Projeto em destaque
+<h2 align="center">Projeto em destaque</h2>
 
-**[GameOn](https://github.com/TCC-Tournament/tcc-tournament)**: plataforma para organizar competições, desenvolvida em equipe como TCC. Atuei principalmente no banco de dados, backend e autenticação, com participação no frontend.
+<p align="center">
+  <a href="https://github.com/TCC-Tournament/tcc-tournament"><strong>GameOn</strong></a>: plataforma para organizar competições, desenvolvida em equipe como TCC.<br>
+  Atuei principalmente no banco de dados, backend e autenticação, com participação no frontend.
+</p>
 
-## Tecnologias
+<h2 align="center">Tecnologias</h2>
 
-- **Experiência prática:** JavaScript, TypeScript, React, Next.js, HTML5, CSS3, MySQL, Git e GitHub
-- **Conhecimento básico:** C, PHP, ASP.NET, PostgreSQL, Supabase, Prisma ORM e Laragon
-- **Estudando:** Python e C#
-- **Quero aprender:** FastAPI, SQLAlchemy, Pandas, Java, Spring Boot, Spring Data JPA, Hibernate, JUnit, Docker e Go
+<div align="center">
+<table>
+  <tr><td><strong>Experiência prática</strong></td><td>JavaScript, TypeScript, React, Next.js, HTML5, CSS3, MySQL, Git e GitHub</td></tr>
+  <tr><td><strong>Conhecimento básico</strong></td><td>C, PHP, ASP.NET, PostgreSQL, Supabase, Prisma ORM e Laragon</td></tr>
+  <tr><td><strong>Estudando</strong></td><td>Python e C#</td></tr>
+  <tr><td><strong>Quero aprender</strong></td><td>FastAPI, SQLAlchemy, Pandas, Java, Spring Boot, Spring Data JPA, Hibernate, JUnit, Docker e Go</td></tr>
+</table>
+</div>
 
 ###
 
 <div>
-  <img style="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&reversal=true&fontSize=70&fontColor=FFFFFF&fontAlign=50&fontAlignY=50&rotate=0&stroke=-&descSize=20&descAlign=50&descAlignY=50&textBg=false&color=gradient"  />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&reversal=true&fontSize=70&fontColor=FFFFFF&fontAlign=50&fontAlignY=50&rotate=0&stroke=-&descSize=20&descAlign=50&descAlignY=50&textBg=false&color=gradient"  />
 </div>
 
 ###
